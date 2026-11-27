@@ -5,11 +5,20 @@ body {
     margin-right: 10px;
 }
 
-article {
+article:nth-child(2n) img {
+    float: right;
+    padding-right: 10px;
+}
+
+article:nth-child(2n) {
+    width: 50%;
     border: 1px solid #333;
 }
 
-article:nth-child(2n) img {
-    float: right;
-}
 
+
+article:nth-child(odd) img, p, article {
+    float: left;
+    margin-right: 10px;
+    padding-left: 10px;
+}
