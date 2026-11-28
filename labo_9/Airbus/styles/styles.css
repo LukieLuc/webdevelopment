@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 95%;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    width: 75%;
+
+}
+
+h1 {
+    font-size: 3em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+h2 {
+    padding-top: 20px;
+    font-size: 2.4em;
+    font-weight: bold;
+}
+
+h1, h2 {
+    text-align: center;
+    color: darkblue;
+}
+
+/* titel en foto vliegtuig daarbovenop */
+header {
+    position: relative;
+    background-image: url('../images/bgsky3.jpg');
+    background-repeat: no-repeat;
+    height: 200px;
+}
+
+header img {
+    position: absolute;
+    bottom: 60px;
+    right: 250px;
+}
+
+/* news */
+
+aside {
+    float: right;
+    padding: 10px 0px 10px 0px;
+    width: 25%;
+    background-color: #dddddd;
+    color: #666;
+    font-size: 0.9em;
+    border: 1px solid #999999;
+}
+
+aside p {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+aside h3 {
+    color: white;
+    background-color: blue;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+/* main/hoofdgebied */
+
+.logo-airbus {
+    float: left;
+    width: 20%;
+}
+
+.logo-airbus img {
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+article {
+    float: left;
+    width: 80%;
+    box-sizing: border-box;
+    padding: 10px 30px 20px 0;   /* boven, rechts, onder, links */
+    text-align: justify;
+}
+
+article span {
+    font-weight: bold;
+    font-style: italic;
+    color: blue;
+}
+
+/* gallery */
+
+.gallery {
+    overflow: hidden;
+    background-color: grey;
+    clear: left;
+    padding: 10px 0 20px 0;
+}
+
+.foto {
+    float: left;
+    margin: 20px 0 0 20px;
+    padding: 10px;
+    background-color: white;
+    border: 1px dashed #999999;
+}
+
+.foto img {
+    width: 180px;
+    height: 180px;
+    display: block;
+}
+
+/* bottom */
+
+.bottom {
+    clear: both;
+    background-color: #666666;
+    color: white;
+}
+
+.bottom div {
+    display: inline-block;
+    line-height: 2em;
+    margin: 0 0 0 120px ;
+}
+
+.bottom a {
+    color: white;
+}
+
+.bottom a:hover {
+    color: red;
+}
+
+/* footer */
+
+footer {
+    text-align: center;
+    background-color: white;
+    color: black;
+}
