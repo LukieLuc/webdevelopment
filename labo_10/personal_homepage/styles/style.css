@@ -1,0 +1,28 @@
+body {
+    font-family: "Albert Sans", sans-serif;
+    background-color: #fefef3;
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 4em;
+}
+
+h1, h2 {
+    font-family: "Unbounded", sans-serif;
+}
+
+
+.hobbies {
+    background-color: rgb(235, 226, 223);
+}
+
+.nav-link {
+    color: white;
+}
+
+nav, .profile div{
+    background-color: rgb(92, 25, 42);
+}
+
+
