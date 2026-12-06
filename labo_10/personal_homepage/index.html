@@ -8,75 +8,67 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/icofont@1.0.0/dist/icofont.min.css" rel="stylesheet">
 
     <title>Document</title>
 </head>
 <body>
     <header>
         <nav class="navbar navbar-expand">
-            <div class="container-fluid text">
-                <a class="navbar-brand" href="#">Lucas V.</a>
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Over ons</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contact</a>
-                    </li>
-                </ul>
+            <div class="container-fluid">
+                <a class="navbar-brand ps-5" href="/index.html">Lucas V.</a>
             </div>
         </nav>
     </header>
 
     <main class="container-fluid">
              <section class="profile">
-                <div class="row">
-                    <div class="ps-5 py-3 col-7 text-white">
+                <div class="row pt-5">
+                    <div class="col-lg-7 ps-5 py-3 text-white">
                         <h1>Lucas <br>Verfaillie</h1>
                         <p>Ik speel gitaar, drums en bas. Ik game graag <br>en 
                             ik programmeer graag in Java en Python.</p>
+                        <div class="profile-gegevens row gx-0 gap-2">
+                            <div class="col-auto mb-0">
+                                <p>Student Bij VIVES</p>
+                            </div>
+                            <div class="col-auto mb-0">
+                                <p>Wervik</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="col-5">
-                        <img src="images/IMG_5592.jpeg" alt="Lucas met zonnebril" width="250px">
+                    <div class="col-lg-5 pt-1">
+                        <img src="images/IMG_5592.jpeg" alt="Lucas met zonnebril">
                     </div>
                 </div>
             </section>
 
-            <section class="personal-info" >
+            <aside class="personal-info pt-3 ps-4" >
                 <div class="row">
-                    <p class="col-3">Volledige Naam</p>
-                    <p class="col-3">Adres</p>
-                    <p class="col-3">Telefoonnummer</p>
-                    <p class="col-3">E-mailadres</p>
+                    <p class="col-lg-3"><span>Volledige Naam</span> <br> Lucas Verfaillie</p>
+                    <p class="col-lg-3"><span>Adres</span> <br> Komenstraat 36, 8940 Wervik</p>
+                    <p class="col-lg-3"><span>Telefoonnummer</span> <br> +91 (000) 8000 404 45</p>
+                    <p class="col-lg-3"><span>E-mailadres</span> <br> lucas.verfaillie@student.vives.be</p>
                 </div>
                 
-                <div class="row">
-                    <p class="col-3">Lucas Verfaillie</p>
-                    <p class="col-3">Komenstraat 36, 8940 Wervik</p>
-                    <p class="col-3">+91 (000) 8000 404 45</p>
-                    <p class="col-3">lucas.verfaillie@student.vives.be</p>
-                </div>
-            </section>
+            </aside>
 
             <section class="hobbies">
                 <div class="row">
-                    <div class="col-12">
+                    <div class="col-12 ps-5 pt-4 pb-2">
                         <h2>Hobbies</h2>
                     </div>
                 </div>
-                <div class="row pt-4">
-                    <div class="col-1">
-                        <img src="images/music.png" alt="" width="50%">
+                <div class="row ps-5 pt-2">
+                    <div class="col-sm-1 col-lg-1 pt-2">
+                        <i class="icon icofont-music icofont-2x"></i>
                     </div>
 
-                    <div class="col-4">
-                        <h3>Muziek Spelen</h3>
+                    <div class="col-sm-11 col-lg-4 pt-2">
+                        <h2>Muziek Spelen</h2>
                     </div>
 
-                    <div class="col-7">
+                    <div class="col-sm-12 col-lg-7">
                         <div class="row">
                             <div class="col-12">
                                 <p>Ik speel graag gitaar, drums en bas.</p>
@@ -84,69 +76,107 @@
                         </div>
                         <div class="row">
                             <div class="col-12">
-                                <p>Op mijn <a href="">Instagram</a> vindt je videos van ik die liedjes speel!</p> 
+                                <p>Op mijn <a href="http://instagram.com/lucasverfaillie12/reels/">Instagram</a>
+                                     vindt je videos van ik die bepaalde liedjes speel!</p> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row ps-5 pt-2">
+                    <div class="col-sm-1 col-lg-1 pt-2">
+                        <i class="icon icofont-game-controller icofont-2x"></i>
+                    </div>
+
+                    <div class="col-sm-11 col-lg-4 pt-2">
+                        <h2>Gamen</h2>
+                    </div>
+
+                    <div class="col-sm-12 col-lg-7">
+                        <div class="row">
+                            <div class="col-12">
+                                <p>Ik speel graag online en offline computerspellen.</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <p><a href="https://store.steampowered.com/">Steam</a>, de bekendste online storefront voor games!</p> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row ps-5 pt-2">
+                    <div class="col-sm-1 col-lg-1 pt-2">
+                        <i class="icon icofont-code icofont-2x"></i>
+                    </div>
+
+                    <div class="col-sm-11 col-lg-4 pt-2">
+                        <h2>Programmeren</h2>
+                    </div>
+
+                    <div class="col-sm-12 col-lg-7">
+                        <div class="row">
+                            <div class="col-12">
+                                <p>Ik maak graag programma's in talen zoals Python of Java.</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <p><a href="https://www.python.org/downloads/">Python</a> kan je via deze link downloaden!</p> 
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <section>
+            <section class="favoriete-albums">
                 <div class="row">
-                    <div class="col-12">
+                    <div class="col-12 px-5 pt-5 pb-3">
                         <h2>Favoriete albums</h2>
                     </div>
                 </div>
 
-                <div class="row">
-                    <div class="col-6">
-                        foto album
+                <div class="row px-5 pb-5">
+                    <div class="muziek-link col-sm-12 col-lg-6">
+                        <img src="images/CureDisintegration.jpg" alt="">
+                        <p>Favoriete band</p>
+                        <p>
+                            <a href="">The Cure</a>
+                        </p>
+                        
                     </div>
-                    <div class="col-6">
-                        foto album
-                    </div>
-                </div>
-
-                <div class="row">
-                    <div class="col-6">
-                        fave band
-                    </div>
-                    <div class="col-6">
-                        fave album op dit momentr
-                    </div>
-                </div>
-
-                <div class="row">
-                    <div class="col-6">
-                        <a href="">The Cure</a>
-                    </div>
-                    <div class="col-6">
-                        <a href="">What's Going On, Marvin Gaye</a>
+                    <div class="muziek-link col-sm-12 col-lg-6">
+                        <img src="images/MarvinGayeWhat'sGoingOnalbumcover.jpg" alt="">
+                        <p>Favoriete album op dit moment</p>
+                        <p>
+                            <a href="">What's Going On - Marvin Gaye</a>
+                        </p>
                     </div>
                 </div>
             </section>
 
-            <section>
-                <div class="row">
+            <section class="prognose-punten">
+                <div class="row pt-5 ps-5">
                     <div class="col-12">
                         <h2>Prognose Punten</h2>
                     </div>
                 </div>
-                <div class="row">
+                <div class="row pb-3 ps-5">
                     <div class="col-12">
                         <p>Mijn verwachte score van Levi, Lucas (D) en Luka.</p>
                     </div>
                 </div>
 
                 <div class="row">
-                    <div class="col-4">
-                        <h3>Web Dev</h3>
+                    <div class="col-sm-12 col-lg-4 ps-5">
+                        <h3>Web Development</h3>
                         <div class="row">
                             <div class="col-3">
                                 <p>Ik</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lucas-kleur" style="width: 75%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
@@ -156,52 +186,75 @@
                         </div>
                         <div class="row">
                             <div class="col-3">
-                                <p>Ik</p>
+                                <p>Levi</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 95%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
+                                    95%
                                 </p>
                             </div>
                         </div>
                         <div class="row">
                             <div class="col-3">
-                                <p>Ik</p>
+                                <p>Lucas (D)</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 95%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
+                                    95%
                                 </p>
                             </div>
                         </div>
                         <div class="row">
                             <div class="col-3">
-                                <p>Ik</p>
+                                <p>Luka</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 90%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
+                                    90%
                                 </p>
                             </div>
                         </div>
                     </div>
-                    <div class="col-4">
+                    <div class="col-sm-12 col-lg-4 ps-5">
                         <h3>Problem Solving</h3>
                         <div class="row">
                             <div class="col-3">
                                 <p>Ik</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lucas-kleur" style="width: 65%"></div>
+                                </div>
+                            </div>
+                            <div class="col-1">
+                                <p>
+                                    65%
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-3">
+                                <p>Levi</p>
+                            </div>
+                            <div class="col-7">
+                                <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 75%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
@@ -211,92 +264,91 @@
                         </div>
                         <div class="row">
                             <div class="col-3">
-                                <p>Ik</p>
+                                <p>Lucas (D)</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 70%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
+                                    70%
                                 </p>
                             </div>
                         </div>
                         <div class="row">
                             <div class="col-3">
-                                <p>Ik</p>
+                                <p>Luka</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 70%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-3">
-                                <p>Ik</p>
-                            </div>
-                            <div class="col-7">
-                                Progrezss bar
-                            </div>
-                            <div class="col-1">
-                                <p>
-                                    75%
+                                    70%
                                 </p>
                             </div>
                         </div>
                     </div>
-                    <div class="col-4">
+                    <div class="col-sm-12 col-lg-4 ps-5">
                         <h3>Excel</h3>
                         <div class="row">
                             <div class="col-3">
                                 <p>Ik</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lucas-kleur" style="width: 70%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
+                                    70%
                                 </p>
                             </div>
                         </div><div class="row">
                             <div class="col-3">
-                                <p>Ik</p>
+                                <p>Levi</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 100%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
+                                    100%
                                 </p>
                             </div>
                         </div><div class="row">
                             <div class="col-3">
-                                <p>Ik</p>
+                                <p>Lucas (D)</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 100%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
+                                    100%
                                 </p>
                             </div>
                         </div><div class="row">
                             <div class="col-3">
-                                <p>Ik</p>
+                                <p>Luka</p>
                             </div>
                             <div class="col-7">
-                                Progrezss bar
+                                <div class="progress" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar vriend-kleur" style="width: 100%"></div>
+                                </div>
                             </div>
                             <div class="col-1">
                                 <p>
-                                    75%
+                                    100%
                                 </p>
                             </div>
                         </div>
