@@ -1,7 +1,7 @@
 .container{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
     background-color: cornflowerblue;
+    grid-template-columns: repeat(3, 1fr);
 }
 
 .container .block{
