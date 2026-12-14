@@ -1,0 +1,53 @@
+html {
+    background-color: #333;
+    font-family: helvetica;
+}
+
+* {
+    padding: 10px;
+}
+
+header, footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ddaa00;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #ccc;
+}
+
+nav a {
+    padding: 50 0px;
+    background-color: white;
+    color: #ddaa00;
+    @media screen and (min-width: 700px) {
+        padding-inline: 25px;
+    }
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: grey;
+
+    @media screen and (min-width: 700px) {
+        justify-content: space-evenly;
+    }
+}
+
+main div {
+    background-color: white;
+}
+
+div a {
+    background-color: rgb(212, 212, 212)
+}
+
+main img {
+    max-width: 100%;
+}
